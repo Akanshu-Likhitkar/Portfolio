@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Akanshu Likhitkar's portfolio of Python, machine learning, NLP and generative AI projects.">
+<meta name="theme-color" content="#0b101a">
+<title>Akanshu Likhitkar · AI &amp; ML Portfolio</title>
+<link rel="stylesheet" href="portfolio.css?v=10">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap nav"><a class="brand" href="#top"><span>AL</span> Akanshu Likhitkar</a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#training">Training</a><a href="#contact">Contact</a><a class="nav-resume" href="Akanshu-Likhitkar-Resume.pdf">Resume</a></nav></div></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="title">
+<div class="hero-copy">
+<p class="eyebrow">AI / ML · PYTHON DEVELOPER</p>
+<h1 id="title">Akanshu<br>Likhitkar<span>.</span></h1>
+<p class="location">Indore, India</p>
+<p class="intro">I build Python applications for document Q&amp;A, text classification and movie recommendations.</p>
+<div class="actions"><a class="button primary" href="#work">Explore my work</a><a class="button" href="https://github.com/Akanshu-Likhitkar">GitHub profile</a><a class="button" href="Akanshu-Likhitkar-Resume.pdf" download>Download resume</a></div>
+</div>
+<img class="portrait" src="akanshu-profile.webp" width="960" height="960" fetchpriority="high" alt="Portrait of Akanshu Likhitkar">
+</section>
+<section class="light" id="work"><div class="wrap section">
+<div class="section-heading"><h2>Selected work</h2><a href="https://github.com/Akanshu-Likhitkar">All repositories</a></div>
+<article class="featured atlas-case">
+<figure class="project-media"><img src="project-art/atlas.webp" alt="Sample interface showing a PDF passage next to a question and answer" width="760" height="333" loading="lazy"><figcaption>Illustrative preview</figcaption></figure>
+<div class="feature-copy"><p class="eyebrow">GENERATIVE AI · RAG</p><h3>Atlas</h3><p>Ask questions about a PDF and get answers grounded in its content. Atlas splits documents into chunks, retrieves relevant passages from ChromaDB, and uses them to generate a response. I worked with Gemini and also built a local setup using Gemma through Ollama.</p><ul class="tags"><li>Python</li><li>LangChain</li><li>Gemini</li><li>ChromaDB</li><li>Streamlit</li></ul><a class="repo-link" href="https://github.com/Akanshu-Likhitkar/RAG" aria-label="Atlas source on GitHub">View GitHub repo</a></div>
+<div class="atlas-demo">
+  <div>
+    <h4>Try an Atlas sample</h4>
+    <p>Open a sample question to see its answer and source passage. This walkthrough uses a preset example from fictional course notes.</p>
+    <ol class="workflow" aria-label="Atlas retrieval workflow"><li>PDF</li><li>Text chunks</li><li>ChromaDB</li><li>Gemini</li><li>Answer</li></ol>
+  </div>
+  <div class="demo-questions">
+    <details name="atlas-samples" open>
+      <summary>How do training and validation data differ?</summary>
+      <p>The model learns from training data. Validation data helps compare model settings before the final evaluation.</p>
+      <blockquote>“Fit the model on training examples. Use a separate validation set to select hyperparameters.”<cite>Sample course notes · p. 2</cite></blockquote>
+    </details>
+    <details name="atlas-samples">
+      <summary>Why keep a separate test set?</summary>
+      <p>The test set gives a final estimate of how the selected model performs on examples it has not seen during training or tuning.</p>
+      <blockquote>“Reserve the test set until model selection is complete.”<cite>Sample course notes · p. 3</cite></blockquote>
+    </details>
+  </div>
+</div>
+</article>
+<article class="featured mood-case">
+<figure class="project-media"><img src="project-art/moodline.webp" alt="Sample text classification interface showing a predicted emotion" width="760" height="333" loading="lazy"><figcaption>Illustrative preview</figcaption></figure>
+  <div class="feature-copy">
+    <p class="eyebrow">DEEP LEARNING · NLP</p>
+    <h3>MoodLine</h3>
+    <p>A text classifier that predicts one of six emotions from a written message.</p>
+    <dl class="case-details">
+      <dt>Model comparison</dt><dd>I compared SimpleRNN, LSTM, GRU and BiGRU. The BiGRU reads the input in both directions to capture surrounding context.</dd>
+      <dt>Deployment</dt><dd>I wrapped the model in a FastAPI endpoint and deployed it to AWS EC2 with GitHub Actions for CI/CD.</dd>
+    </dl>
+    <a class="repo-link" href="https://github.com/Akanshu-Likhitkar/MoodLine" aria-label="MoodLine source on GitHub">View GitHub repo</a>
+  </div>
+  </article>
+<h3 class="more-heading">More projects</h3>
+<div class="grid more-projects" aria-label="More projects">
+<article class="card">
+<figure class="project-media"><img src="project-art/cinematch.webp" alt="Sample movie search and recommendations interface" width="760" height="334" loading="lazy"><figcaption>Illustrative preview</figcaption></figure>
+<div class="card-body"><p class="eyebrow">MACHINE LEARNING</p><h3>CineMatch</h3><p>Recommends similar movies using TF-IDF and cosine similarity. The Streamlit interface uses FastAPI and TMDB to let people search for a movie before exploring matches.</p><ul class="tags"><li>scikit-learn</li><li>Streamlit</li><li>TMDB</li></ul><a class="repo-link" href="https://github.com/Akanshu-Likhitkar/Movie-Recommendation-2" aria-label="CineMatch source on GitHub">View GitHub repo</a></div>
+</article>
+<article class="card">
+<figure class="project-media"><img src="project-art/next-word.webp" alt="Sample phrase input with suggested next words" width="760" height="334" loading="lazy"><figcaption>Illustrative preview</figcaption></figure>
+<div class="card-body"><p class="eyebrow">NATURAL LANGUAGE PROCESSING</p><h3>Next-Word Predictor</h3><p>Predicts the next word in a phrase. I compared RNN, LSTM and BiGRU models and built a FastAPI endpoint for generating continuations.</p><ul class="tags"><li>Python</li><li>TensorFlow</li><li>FastAPI</li></ul><a class="repo-link" href="https://github.com/Akanshu-Likhitkar/Next-Word" aria-label="Next-Word Predictor source on GitHub">View GitHub repo</a></div>
+</article>
+<article class="card">
+<figure class="project-media"><img src="project-art/mental-health.webp" alt="Sample survey and score prediction interface" width="760" height="333" loading="lazy"><figcaption>Illustrative preview</figcaption></figure>
+<div class="card-body"><p class="eyebrow">MACHINE LEARNING</p><h3>Student Mental Health</h3><p>Built regression pipelines to estimate a student mental health score from academic, behavioral and lifestyle data. Tuned the models with RandomizedSearchCV and exposed predictions through FastAPI.</p><ul class="tags"><li>scikit-learn</li><li>Pandas</li><li>FastAPI</li></ul><a class="repo-link" href="https://github.com/Akanshu-Likhitkar/Mental-Health" aria-label="Student Mental Health source on GitHub">View GitHub repo</a></div>
+</article>
+<article class="card">
+<figure class="project-media"><img src="project-art/socket-chat.webp" alt="Sample real-time chat interface" width="760" height="333" loading="lazy"><figcaption>Illustrative preview</figcaption></figure>
+<div class="card-body"><p class="eyebrow">GENERATIVE AI · REAL-TIME WEB</p><h3>Socket.IO AI Chatbot</h3><p>Built a chat interface that sends user messages over Socket.IO, calls Gemini on the backend, and returns the response to the browser through a socket event.</p><ul class="tags"><li>Socket.IO</li><li>Gemini API</li><li>JavaScript</li></ul><a class="repo-link" href="https://github.com/Akanshu-Likhitkar/Chatbot-with-Socket.io" aria-label="Socket.IO AI Chatbot source on GitHub">View GitHub repo</a></div>
+</article>
+</div>
+</div></section>
+<section id="about" class="wrap section about" aria-labelledby="about-heading">
+  <div class="about-intro">
+    <h2 id="about-heading">About me</h2>
+    <p class="about-lead">I’m a Computer Science undergraduate in Indore, graduating in 2027. I build Python applications that take machine learning models from experiments to usable tools.</p>
+    <p>With Atlas, I built a document Q&amp;A pipeline from PDF ingestion to retrieval and answer generation. With MoodLine, I compared recurrent models for emotion detection and deployed the BiGRU model on AWS EC2 behind a FastAPI endpoint.</p>
+    <a class="button" href="#contact">Discuss internship opportunities</a>
+  </div>
+  <div class="about-details">
+    <div class="toolkit">
+      <h3>Technical skills</h3>
+      <dl>
+        <dt>Machine learning &amp; NLP</dt><dd>Python, scikit-learn, TensorFlow, Keras</dd>
+        <dt>Generative AI</dt><dd>LangChain, Gemini API, Hugging Face, ChromaDB</dd>
+        <dt>Applications &amp; deployment</dt><dd>FastAPI, Streamlit, React, Git, AWS EC2, GitHub Actions</dd>
+      </dl>
+    </div>
+    <div class="education-panel">
+      <h3>Education</h3>
+      <ul class="education">
+  <li><div><strong>B.Tech in Computer Science &amp; Engineering</strong><p>Sushila Devi Bansal College of Technology, Indore · RGPV</p></div><span>2023–2027 · 7.09/10 CGPA</span></li>
+  <li><div><strong>Class XII</strong><p>Meher Public Higher Secondary School</p></div><span>79%</span></li>
+  <li><div><strong>Class X</strong><p>Meher Public Higher Secondary School</p></div><span>81%</span></li>
+</ul>
+    </div>
+  </div>
+</section>
+<section id="training" class="training"><div class="wrap section"><h2>Training &amp; certifications</h2><div class="training-grid"><article><p class="eyebrow">AUGUST 2026 – PRESENT</p><h3>AI/ML Trainee</h3><p class="company">Technorizen Software Solutions</p><ul><li>Built Python pipelines for data preparation, model training and evaluation.</li><li>Worked on RAG applications using LangChain and exposed model predictions through FastAPI.</li></ul></article><article><h3>Certifications</h3><ul><li>Oracle AI Foundations Associate</li><li>Python (Basic) · HackerRank</li></ul></article></div></div></section>
+<section id="contact" class="contact"><div class="wrap contact-inner"><div><p class="eyebrow">CONTACT</p><h2>Let’s connect</h2><p>I’m interested in AI/ML internship opportunities and Python projects.</p></div><div class="actions"><a class="button primary" href="mailto:akanshulikhitkar552@gmail.com">Email me</a><a class="button" href="https://www.linkedin.com/in/akanshu-likhitkar/">LinkedIn</a></div></div></section>
+</main><footer class="wrap footer"><span>© 2026 Akanshu Likhitkar</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
